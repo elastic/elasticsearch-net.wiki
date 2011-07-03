@@ -16,7 +16,31 @@ Deleting documents in NEST can be done several ways.
             this.ConnectedClient.Delete(searchProjects);
             this.ConnectedClient.DeleteAsync(searchProjects, c => /* called later */);
 
+### By Query
+
+            var query = @" { ""query"" : {
+	                            ""match_all"" : { }
+			} }";
+            this.ConnectedClient.DeleteByQuery<ElasticSearchProject>(query);
+            this.ConnectedClient.DeleteByQueryAsync<ElasticSearchProject>(query, c => /* called later */);
+
+Elasticsearch allows you to delete over multiple types and indexes, so does NEST.
+
+            this.ConnectedClient.DeleteByQueryOverIndices<ElasticSearchProject>(query, new[] { "index1", "index2" });
+            this.ConnectedClient.DeleteByQueryOverIndices<ElasticSearchProject>(query, new[] { "index1", "index2" }
+                        new[] { "type1", "type" });
+
+As always `*Async` variants are available too.
+
+You can also delete by query over all the indexes and types:
+
+            this.ConnectedClient.DeleteByQueryOverAll<ElasticSearchProject>(query);
+
+**NOTE**
+
 Similar to [[Indexing]] all of these have many overloads allowing you to specify `index`, `typename`, `id`, `DeleteParameters`, `BulkParameters`, `SimpleBulkParameters` to gain fine grained control of your delete operation.
+
+The DeleteByQuery variants can be passed a `DeleteByQueryParameters`
 
 ## Indices
 Deleting complete indeces can be done using the `DeleteMapping` call.
