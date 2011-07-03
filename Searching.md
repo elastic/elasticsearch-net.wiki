@@ -1,7 +1,7 @@
 # Searching
 
 ## String based queries
-As of yet NEST only supports sending queries as strings, it will present the results strongly typed.
+As of yet NEST only supports sending queries as strings, it will present the results back strongly typed.
 
 	var queryResults = this.ConnectedClient.Search<ElasticSearchProject>(
 				@" { ""query"" : {
