@@ -1,1 +1,4 @@
+* [[Connecting]]
 * [[Indexing]]
+* [[Searching]]
+* [[Deleting]]
