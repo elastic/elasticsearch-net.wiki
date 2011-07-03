@@ -34,5 +34,5 @@ Calling `SetMaximumAsyncConnections()` on `ConnectionSettings` will set the maxi
 ### TypeNameInferrer
 You can pass a `Func<string,string>` to SetTypeNameInferrer()` on `ConnectionSettings` to overide NEST's default behavior of lowercasing and pluralizing typenames.
 
-### UsePrettyRequests
-Setting `UsePrettyRequests()` on `ConnectionSettings` will append `pretty=true` to all the requests to tell ElasticSearch we want nicely formatted responces, setting this does **not** prettify requests since stuff like bulk requests in ElasticSearch follows a very exact line delimited format.
+### UsePrettyResponses
+Setting `UsePrettyResponses()` on `ConnectionSettings` will append `pretty=true` to all the requests to inform ElasticSearch we want nicely formatted responses, setting this does **not** prettify requests themselves because bulk requests in ElasticSearch follow a very exact line delimited format.
