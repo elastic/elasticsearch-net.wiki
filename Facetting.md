@@ -26,19 +26,21 @@ NEST will infer the right key from the specified lambda. You can also opt for sp
 ### Corresponding Types
 The following lists the elasticsearch facet type and their corresponding NEST strongly typed class 
 
-`terms_stats` => `TermStatsFacet`
+***terms_stats*** => `TermStatsFacet`
 
-`statistical` => `StatisticalFacet`
+***statistical*** => `StatisticalFacet`
 
-`terms` => `TermFacet`
+This is a special facet kind that will always return 1 facet. you can use the Facet overload instead  i.e: `queryResults.Facet<StatisticalFacet>(p=>p.LOC)`. This can only be done for facets types expected to always return 1, which for now only is the `StatisticalFacet`.
 
-`histogram`  => `HistogramFacet`
+***terms*** => `TermFacet`
 
-`date_histogram` => `DateHistogramFacet`
+***histogram***  => `HistogramFacet`
 
-`range` => `DateRangeFacet`, `RangeFacet` 
+***date_histogram*** => `DateHistogramFacet`
+
+***range*** => `DateRangeFacet`, `RangeFacet` 
 
 Depending on whether you facet on a date or not it might be handy to cast to `DateRangeFacet` which will take care of casting from ElasticSearch's long UTC date format since the epoch for you.
 
-`geo_distance` => `GeoDistanceFacet`
+***geo_distance*** => `GeoDistanceFacet`
 					
