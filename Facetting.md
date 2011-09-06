@@ -32,7 +32,7 @@ If you are interested in the facet meta data (such as missing) you can use the f
 
 this will return a `FacetMetaData` object which as a `Facets` property you will have to manually cast i.e `facetMetaData .Facets.Cast<TermFacet>()` 
 
-Since the facet key in elasticsearch does not have to be unique for completeness sake there's also a 'FacetMetaDataAll` which returns an `IEnumerable<FacetMetaData>` its probably best to never have duplicate facet key names though.
+Since the facet key in elasticsearch does not have to be unique for completeness sake there's also a `FacetMetaDataAll` method which returns an `IEnumerable<FacetMetaData>` its probably best to never have duplicate facet key names though.
 
 ## Corresponding Types
 The following lists the elasticsearch facet type and their corresponding NEST strongly typed class 
