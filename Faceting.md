@@ -1,4 +1,4 @@
-# Facetting
+# Faceting
 ## Specify facets during search.
 For now one can only search by string. 
 
