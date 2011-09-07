@@ -33,7 +33,7 @@ client.Map(Map<ElasticSearchProject>.Field(t=>t.Property, new FieldType { Name =
 This sounds like a long list but some of them should be quite easy to map.
 
 ## .NET 4.0
-Once all of the above is done i am hoping to focus on the QueryDSL. I am still pondering about how to most cleanly implement this in 3.5. .net 4.0 dynamic and named parameters would open up a wealth of options in that department so much so I might want to bump to NEST to 4.0 after the roadmap. This will also give us the opportunity to clean up all the overloads/
+Once all of the above is done the QueryDSL should be tackled..NET 4.0 dynamic and named parameters would open up a wealth of options. So much so I'd like to bump NEST to 4.0 after the roadmap. This will also give us the opportunity to clean up all the overloads.
 
 ## Contribute
 Even if you are not able to contribute code any thoughts on the general direction of NEST, the roadmap, queryDSL, your plans and usecases with NEST are greatly appreciated.
