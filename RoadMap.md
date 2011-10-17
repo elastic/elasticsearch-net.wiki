@@ -14,7 +14,7 @@ client.Map(Map<ElasticSearchProject>.Field(t=>t.Property, new FieldType { Name =
 * ***index creation*** with all the options available (sharding etc), right now it will create indexes as soon as you start indexing using ES's defaults.
 * ***perculate responses***
 * <del>***explanation responses***</del>
-* ***version responses***
+* <del>***version responses***</del>
 * ***count***
 * ***templates***
 * ***refresh***
