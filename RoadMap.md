@@ -15,7 +15,7 @@ client.Map(Map<ElasticSearchProject>.Field(t=>t.Property, new FieldType { Name =
 * ***perculate responses***
 * <del>***explanation responses***</del>
 * <del>***version responses***</del>
-* ***count***
+* <del>***count***</del>
 * ***templates***
 * ***refresh***
 * ***optimize***
