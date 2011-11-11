@@ -17,14 +17,14 @@ client.Map(Map<ElasticSearchProject>.Field(t=>t.Property, new FieldType { Name =
 * <del>***version responses***</del>
 * <del>***count***</del>
 * ***templates***
-* ***refresh***
+* <del>***refresh***</del>
 * ***optimize***
 * ***flush***
 * ***get / put setting***
 * ***status***
 * ***analyze***
 * ***snapshot***
-* ***open / close index*** (catch any exceptions this might throw at ES in the client later on because of this)
+* <del>***open / close index*** (catch any exceptions this might throw at ES in the client later on because of this)</del>
 * ***segments***
 * ***indeces exists***
 * ***cluster responses***
