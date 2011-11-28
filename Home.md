@@ -1,6 +1,6 @@
 # Getting Started
 * [Connecting](https://github.com/Mpdreamz/NEST/wiki/Connecting)
-* [Indexing](https://github.com/Mpdreamz/NEST/wiki/Indexing)
+* [Indexing](https://github.com/Mpdreamz/NEST/wiki/Index)
 * [Searching](https://github.com/Mpdreamz/NEST/wiki/Searching)
     * [Faceting] (https://github.com/Mpdreamz/NEST/wiki/Faceting)
 * [Deleting](https://github.com/Mpdreamz/NEST/wiki/Deleting)
