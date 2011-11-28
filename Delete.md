@@ -1,4 +1,6 @@
 # Deleting
+for tests see: https://github.com/Mpdreamz/NEST/blob/master/src/ElasticSearch.Tests/DeleteTests.cs
+
 ## Documents
 Deleting documents in NEST can be done several ways.
 ### By Id
