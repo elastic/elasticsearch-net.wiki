@@ -3,8 +3,10 @@
 ### Remap Type from attributes
 ```C#
 this.ConnectedClient.Map<ElasticSearchProject>()
-``` 
+```
+
 or 
+
 ```C#
 this.ConnectedClient.Map<ElasticSearchProject>("alternateindex","alternatetypename")
 ```
