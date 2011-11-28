@@ -1,3 +1,4 @@
+For tests see: https://github.com/Mpdreamz/NEST/blob/master/src/ElasticSearch.Tests/ConnectionTests.cs
 # Connecting
 This section describes how to instantiate a client and have it connect to the server.
 
