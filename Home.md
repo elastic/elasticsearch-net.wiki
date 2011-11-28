@@ -16,7 +16,7 @@ Core
 * Multi Get
 * [[Search]]
 * Percolate
-* [[Bulk]]
+* [Bulk](https://github.com/Mpdreamz/NEST/wiki/Index)
 * [[Count]]
 * [[Delete By Query]]
 * More Like This
