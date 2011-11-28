@@ -1,3 +1,4 @@
+# Getting Started
 * [Connecting](https://github.com/Mpdreamz/NEST/wiki/Connecting)
 * [Indexing](https://github.com/Mpdreamz/NEST/wiki/Indexing)
 * [Searching](https://github.com/Mpdreamz/NEST/wiki/Searching)
@@ -5,18 +6,23 @@
 * [Deleting](https://github.com/Mpdreamz/NEST/wiki/Deleting)
 * [Mapping](https://github.com/Mpdreamz/NEST/wiki/Mapping)
 
+# Documentation
+
 Core
-* Index
-* Delete
-* Get
+
+* [[Index]]
+* [[Delete]]
+* [[Get]]
 * Multi Get
-* Search
+* [[Search]]
 * Percolate
-* Bulk
-* Count
-* Delete By Query
+* [[Bulk]]
+* [[Count]]
+* [[Delete By Query]]
 * More Like This
+
 Indices
+
 * Aliases
 * Analyze
 * Create Index
@@ -37,7 +43,9 @@ Indices
 * Segments
 * Clear Cache
 * Indices Exists
+
 Cluster
+
 * Health
 * State
 * Update Settings
