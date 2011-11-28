@@ -3,7 +3,7 @@
 * [Indexing](https://github.com/Mpdreamz/NEST/wiki/Index)
 * [Searching](https://github.com/Mpdreamz/NEST/wiki/Searching)
     * [Faceting] (https://github.com/Mpdreamz/NEST/wiki/Faceting)
-* [Deleting](https://github.com/Mpdreamz/NEST/wiki/Deleting)
+* [Deleting](https://github.com/Mpdreamz/NEST/wiki/Delete)
 * [Mapping](https://github.com/Mpdreamz/NEST/wiki/Mapping)
 
 # Documentation
