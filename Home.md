@@ -18,30 +18,30 @@ Core
 * Percolate
 * [Bulk](https://github.com/Mpdreamz/NEST/wiki/Index)
 * [[Count]]
-* [[Delete By Query]]
+* [Delete By Query](https://github.com/Mpdreamz/NEST/wiki/Delete)
 * More Like This
 
 Indices
 
-* Aliases
-* Analyze
-* Create Index
-* Delete Index
-* Open/Close Index
+* [[Aliases]]
+* [[Analyze]]
+* [[Create Index]]
+* [[Delete Index]]
+* [[Open/Close Index]]
 * Get Settings
-* Get Mapping
-* Put Mapping
-* Delete Mapping
-* Refresh
-* Optimize
-* Flush
-* Snapshot
+* [[Get Mapping]]
+* [[Put Mapping]]
+* [[Delete Mapping]]
+* [[Refresh]]
+* [[Optimize]]
+* [[Flush]]
+* [[Snapshot]]
 * Update Settings
 * Templates
 * Stats
 * Status
 * Segments
-* Clear Cache
+* [[Clear Cache]]
 * Indices Exists
 
 Cluster
