@@ -1,3 +1,6 @@
+for response tests see: https://github.com/Mpdreamz/NEST/tree/master/src/ElasticSearch.Tests/Search
+for facet response tests: https://github.com/Mpdreamz/NEST/tree/master/src/ElasticSearch.Tests/Facet
+
 # Searching
 
 ## String based queries
