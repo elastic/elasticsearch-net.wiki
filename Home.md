@@ -36,7 +36,7 @@ Indices
 * [[Optimize]]
 * [[Flush]]
 * [[Snapshot]]
-* Update Settings
+* [[Update Settings]]
 * Templates
 * Stats
 * Status
