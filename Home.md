@@ -28,7 +28,7 @@ Indices
 * [[Create Index]]
 * [[Delete Index]]
 * [[Open/Close Index]]
-* Get Settings
+* [[Get Settings]]
 * [[Get Mapping]]
 * [[Put Mapping]]
 * [[Delete Mapping]]
