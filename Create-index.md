@@ -1,4 +1,18 @@
+## Note 
+When adding settings strip the `index.` prefix when passing settings found for example here:http://www.elasticsearch.org/guide/reference/index-modules/
+
 ## Examples 
+
+### Simple example
+```C#
+var client = this.ConnectedClient;
+var settings = new IndexSettings();
+settings.NumberOfReplicas = 1;
+settings.NumberOfShards = 5;
+settings.Add("merge.policy.merge_factor","10");
+settings.Add("search.slowlog.threshold.fetch.warn", "1s");
+client.CreateIndex("myindexname", settings);
+```
 
 ### Create index with type and name
 
