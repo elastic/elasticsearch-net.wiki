@@ -38,7 +38,7 @@ Indices
 * [[Snapshot]]
 * [[Update Settings]]
 * Templates
-* Stats
+* [[Stats]]
 * Status
 * Segments
 * [[Clear Cache]]
