@@ -1,5 +1,6 @@
 # Getting Started
 * [Connecting](https://github.com/Mpdreamz/NEST/wiki/Connecting)
+* [[Handling Responses]]
 * [Indexing](https://github.com/Mpdreamz/NEST/wiki/Index)
 * [Searching](https://github.com/Mpdreamz/NEST/wiki/Search)
     * [Faceting] (https://github.com/Mpdreamz/NEST/wiki/Faceting)
