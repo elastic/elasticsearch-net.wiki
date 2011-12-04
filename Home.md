@@ -41,7 +41,7 @@ Indices
 * Templates
 * [[Stats]]
 * Status
-* Segments
+* [[Segments]]
 * [[Clear Cache]]
 * [[Indices Exists]]
 
