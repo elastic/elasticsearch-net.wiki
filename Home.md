@@ -43,7 +43,7 @@ Indices
 * Status
 * Segments
 * [[Clear Cache]]
-* Indices Exists
+* [[Indices Exists]]
 
 Cluster
 
