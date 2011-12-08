@@ -14,7 +14,7 @@ Core
 * [[Index]]
 * [[Delete]]
 * [[Get]]
-* Multi Get
+* [[Multi Get]]
 * [[Search]]
 * Percolate
 * [Bulk](https://github.com/Mpdreamz/NEST/wiki/Index)
