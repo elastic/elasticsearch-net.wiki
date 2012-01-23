@@ -13,7 +13,7 @@ The query dsl is still a work in progress and currently looks like this:
 		.SortAscending(f => f.LOC)
 		.SortDescending(f => f.Name)
 		.Query(q => q
-			.Term(f=>f.Name, "elasticsearch.pm")
+			.Term(f=>f.Name, "elasticsearch.pm", Boost: 1.0)
 		)
 	);
 
