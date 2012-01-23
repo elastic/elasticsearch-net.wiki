@@ -24,9 +24,6 @@ If you just want to match everything there's a shortcut to `match_all`:
 	var results = client.Search<ElasticSearchProject>(s => s
 		.From(0)
 		.Size(10)
-		.Fields(f => f.Id, f => f.Name)
-		.SortAscending(f => f.LOC)
-		.SortDescending(f => f.Name)
 		.MatchAll()
 	);
 
