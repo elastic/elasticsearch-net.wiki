@@ -1,3 +1,3 @@
-The wiki has been discontinued in favor of the new gh-pages based documentation site:
+The wiki has been discontinued in favor of the Elastic Clients Documentation
 
-#[Read the documentation here](http://nest.azurewebsites.net)
+#[Read the documentation here](https://www.elastic.co/guide/en/elasticsearch/client/net-api/current/index.html)
